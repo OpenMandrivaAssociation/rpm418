@@ -240,6 +240,7 @@ BuildRequires:	pkgconfig(bzip2)
 BuildRequires:	pkgconfig(liblzma) >= 5
 BuildRequires:	pkgconfig(libzstd)
 BuildRequires:	automake
+BuildRequires:	slibtool
 BuildRequires:	openmp-devel
 BuildRequires:	pkgconfig(libelf)
 BuildRequires:	binutils-devel
