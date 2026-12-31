@@ -1,3 +1,4 @@
+setBadness("unused-rpmlintrc-filter", 0)
 addFilter('rpm\..*: standard-dir-owned-by-package (\(.*\) |)/var/lib/rpm')
 # For multiarch-dispatch.h
 addFilter('rpm\..*: devel-file-in-non-devel-package (\(.*\) |)/usr/include/multiarch-dispatch.h')
