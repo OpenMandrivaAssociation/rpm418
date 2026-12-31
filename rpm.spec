@@ -97,7 +97,7 @@ Summary:	Old version of the RPM package management system
 Name:		rpm418
 Epoch:		4
 Version:	4.18.2
-Release:	%{?snapver:0.%{snapver}.}1
+Release:	%{?snapver:0.%{snapver}.}2
 Group:		System/Configuration/Packaging
 Url:		https://www.rpm.org/
 Source0:	http://ftp.rpm.org/releases/%{srcdir}/rpm-%{srcver}.tar.bz2
